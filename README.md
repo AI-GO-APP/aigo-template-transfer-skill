@@ -1,5 +1,7 @@
 # aigo-template-transfer-skill
 
+> **平台世代：AI GO v1。** 本 skill 處理的是 v1 的 Custom App（VFS）與 developer.ai-go.app 的模板上架流程。已升級 AI GO v2 的租戶（Worker／Container Service）不適用；v2 是否提供對應的模板上架機制，截至 2027-01-01 未判定。
+
 把 AI GO custom app(線上 app 或 FDE repo)轉化為可上架的 template,
 並直接在 [AI GO Developer 平台](https://developer.ai-go.app) 建立 dev_module 草稿、
 跑沙箱端到端測試、送審。
