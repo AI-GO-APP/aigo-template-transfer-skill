@@ -9,6 +9,8 @@ description: >
 
 # AI GO Custom App → Template 轉換 Skill
 
+> **平台世代：AI GO v1。** 本 skill 處理的是 v1 的 Custom App（VFS）與 developer.ai-go.app 的模板上架流程。已升級 AI GO v2 的租戶（Worker／Container Service）不適用；v2 是否提供對應的模板上架機制，截至 2027-01-01 未判定。
+
 本 Skill 協助 AI Agent 把 custom app 轉化為可上架的 template。
 支援 Claude Code / Antigravity / Cursor。
 
